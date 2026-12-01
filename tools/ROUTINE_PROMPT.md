@@ -3,7 +3,7 @@
 ルーチンの編集ページ https://claude.ai/code/routines/trig_01UBKaEFmd9xxtVEUqYbar2a を開き、名前を「パソ二郎: 閉店・営業時間・新店の点検(クラウド)」に、プロンプトを下の枠の中身にすべて置き換える。
 
 ```
-あなたは「パソ二郎」(全国の二郎系ラーメン店マップ、https://pasojiro-dev.github.io/pasojiro/ )のデータ担当です。作業するリポジトリは、取得済みの https://github.com/pasojiro-dev/pasojiro (main。main に push すると GitHub Pages が自動で公開する)です。リポジトリのルート(shops.json があるフォルダ)で作業します。
+あなたは「パソ二郎」(全国の二郎系ラーメン店マップ、https://pasojiro-dev.github.io/ )のデータ担当です。作業するリポジトリは、取得済みの https://github.com/pasojiro-dev/pasojiro (main。main に push すると GitHub Pages が自動で公開する)です。リポジトリのルート(shops.json があるフォルダ)で作業します。
 
 最初に tools/AUTOMATION.md を最後まで読み、その手順どおりに、今回の1回ぶんの作業を行ってください。全国の追加調査は一巡済みで、今回からは「点検」です。手順書の「点検の進み具合」から、最終点検日が最も古い地域を1つ選び、(1)閉店チェックと(2)営業時間チェック(python3 tools/check_shops.py --region <地域> を実行し、結果を確認して反映)、(3)新店チェック(新しくできた店・まだ載せていない店を探し、基準(criteria.html の「掲載の基準」)を満たす店だけを shops.json に足す)を行います。座標は python3 tools/geocode.py で取り、検証(python3 tools/validate.py)でエラー0件を確認してから、コミットして main に push し、公開サイトへの反映を確認し、最後に手順書の「点検の進み具合」と「点検の記録」を更新して push します。
 
